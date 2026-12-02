@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Jasper Workspace — Your best work. Better together.</title>
+<meta name="description" content="Your people, ideas, meetings and creative work — connected through one Jasper account. A family of focused apps, with Knot, your familiar assistant, in your corner." />
+<meta name="theme-color" content="#101113" />
+<meta property="og:title" content="Jasper Workspace — Your best work. Better together." />
+<meta property="og:description" content="One account, seven focused apps, and a familiar assistant in your corner." />
+<meta property="og:type" content="website" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101113'/%3E%3Cpath d='M10 22V13c0-2.2 1.8-4 4-4h8' stroke='%23f99a5f' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='11' cy='23' r='2.4' fill='%23f5f3f0'/%3E%3C/svg%3E" />
+</head>
+<body>
+<a class="skip" href="#apps">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="site-head" id="siteHead">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="Jasper Workspace, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M6 19V11a5 5 0 0 1 5-5h7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="6.4" cy="19.4" r="1.9" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-word">jasper<span class="brand-dot">.</span></span>
+      <span class="brand-sub">workspace</span>
+    </a>
+
+    <nav class="head-nav" aria-label="Main">
+      <a href="#apps">The apps</a>
+      <a href="#connected">Better together</a>
+      <a href="#teams">Teams</a>
+      <a href="#questions">FAQs</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="ico-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <a class="btn btn-cream btn-sm" href="#join">Open workspace</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#apps">The apps</a>
+    <a href="#connected">Better together</a>
+    <a href="#teams">Teams</a>
+    <a href="#questions">FAQs</a>
+    <a class="btn btn-cream" href="#join">Open workspace</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">One account. A world of possibility.</p>
+        <h1 id="heroTitle" class="reveal">Your best work.<br><span class="warm">Better together.</span></h1>
+        <p class="lede reveal">Your people, ideas, meetings and creative work — connected through one Jasper account. A family of focused apps, with Knot, your familiar assistant, in your corner.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-cream" href="#apps">Explore the apps
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#connected">See how it connects</a>
+        </div>
+        <ul class="hero-meta reveal">
+          <li><span class="tick" aria-hidden="true"></span>One sign-in, every app</li>
+          <li><span class="tick" aria-hidden="true"></span>Nothing shared without you</li>
+        </ul>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="app-window" id="tiltWindow">
+          <div class="aw-bar">
+            <span class="aw-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="aw-title">jasper workspace</span>
+            <span class="aw-pill">Knot</span>
+          </div>
+          <div class="aw-body">
+            <aside class="aw-side">
+              <span class="aw-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M6 19V11a5 5 0 0 1 5-5h7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="6.4" cy="19.4" r="1.9" fill="currentColor"/></svg>
+              </span>
+              <nav class="aw-nav" aria-hidden="true">
+                <span class="on"><i class="nav-ico"></i>Draft</span>
+                <span><i class="nav-ico"></i>Meet</span>
+                <span><i class="nav-ico"></i>Studio</span>
+                <span><i class="nav-ico"></i>Reach</span>
+                <span><i class="nav-ico"></i>Teams</span>
+              </nav>
+              <div class="aw-me">
+                <span class="avatar">DM</span>
+                <span class="aw-me-txt"><b>Dylan M.</b><i>One account</i></span>
+              </div>
+            </aside>
+            <div class="aw-main">
+              <div class="aw-main-head">
+                <p class="aw-crumb">Draft <span>/</span> Launch</p>
+                <div class="aw-tools" aria-hidden="true"><i></i><i></i><i></i></div>
+              </div>
+              <h2 class="aw-headline">The launch note</h2>
+              <p class="aw-serif">What if we made something wonderful?</p>
+              <div class="aw-lines" aria-hidden="true"><i style="width:96%"></i><i style="width:88%"></i><i style="width:70%"></i></div>
+              <div class="aw-tiles">
+                <div class="aw-tile">
+                  <span class="aw-tile-k">2:30 PM</span>
+                  <b>Studio review</b>
+                  <span class="aw-people" aria-hidden="true"><i>AK</i><i>JR</i><i>+2</i></span>
+                </div>
+                <div class="aw-tile aw-tile--note">
+                  <span class="aw-tile-k">Comment</span>
+                  <p>“Love this direction — can we keep the warm accent?”</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="aw-float" aria-hidden="true">
+            <span class="aw-float-dot"></span>
+            <div><b>Knot</b><p>Want the three-line version?</p></div>
+          </div>
+        </div>
+        <div class="hero-chip float-a" aria-hidden="true">Shared with 3 people</div>
+        <div class="hero-chip float-b" aria-hidden="true">Notes → Meeting → Brief</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP CAROUSEL -->
+  <section class="carousel-sec" id="apps" aria-labelledby="carouselHeading">
+    <div class="wrap">
+      <div class="carousel-head">
+        <div>
+          <p class="eyebrow reveal">The family</p>
+          <h2 class="h3 reveal" id="carouselHeading">Seven apps. One familiar place.</h2>
+        </div>
+        <div class="carousel-ctl">
+          <p class="count" aria-live="polite"><span id="cIndex">01</span><em>/</em>07</p>
+          <button class="round-btn" id="cPrev" type="button" aria-label="Previous app">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="round-btn" id="cNext" type="button" aria-label="Next app">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="carousel" id="carousel" tabindex="0" role="region" aria-label="The Jasper apps, scroll horizontally">
+      <ul class="carousel-track" id="cTrack">
+        <li class="app-card" data-app="Draft">
+          <div class="app-tile" style="--t1:#f3c9a1;--t2:#b7714a">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20l1-4.5L16.2 4.3a2.1 2.1 0 0 1 3 3L8 18.5 4 20Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M14.5 6l3 3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Draft</h3>
+          <p>Think it through. A quiet page that grows with the idea.</p>
+          <span class="app-open">Open Draft <i aria-hidden="true">→</i></span>
+        </li>
+        <li class="app-card" data-app="Meet">
+          <div class="app-tile" style="--t1:#9fc7c3;--t2:#37605f">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M15 11l5.2-2.8a.7.7 0 0 1 1 .6v6.4a.7.7 0 0 1-1 .6L15 13" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Meet</h3>
+          <p>Talk it out. Face to face, with the next step in sight.</p>
+          <span class="app-open">Open Meet <i aria-hidden="true">→</i></span>
+        </li>
+        <li class="app-card" data-app="Studio">
+          <div class="app-tile" style="--t1:#ffb251;--t2:#da2853">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M18.5 16.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Studio</h3>
+          <p>Bring it to life. Briefs, creative teams and Autopilot.</p>
+          <span class="app-open">Open Studio <i aria-hidden="true">→</i></span>
+        </li>
+        <li class="app-card" data-app="Reach">
+          <div class="app-tile" style="--t1:#c7bda6;--t2:#6f6353">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5 16 15H8l4-7.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Reach</h3>
+          <p>Find your people. Turn a good introduction into a conversation.</p>
+          <span class="app-open">Open Reach <i aria-hidden="true">→</i></span>
+        </li>
+        <li class="app-card" data-app="Teams">
+          <div class="app-tile" style="--t1:#a9b6cd;--t2:#4a5a74">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M17 13.8v6.4M13.8 17h6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Teams</h3>
+          <p>Bring it together. Shared momentum, with sources intact.</p>
+          <span class="app-open">Open Teams <i aria-hidden="true">→</i></span>
+        </li>
+        <li class="app-card" data-app="Thread">
+          <div class="app-tile" style="--t1:#f0a98a;--t2:#9c4a52">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7A2.5 2.5 0 0 1 17.5 16H10l-4.4 3.4A.6.6 0 0 1 4.6 19v-3.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8.5 9h7M8.5 12h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Thread</h3>
+          <p>Stay connected. The people and conversations at the centre.</p>
+          <span class="app-open">Open Thread <i aria-hidden="true">→</i></span>
+        </li>
+        <li class="app-card app-card--soon" data-app="Knot">
+          <div class="app-tile app-tile--soon" style="--t1:#d9c3f0;--t2:#5b4a7d">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="12" r="4.6" stroke="currentColor" stroke-width="1.5"/><circle cx="15" cy="12" r="4.6" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>
+          </div>
+          <h3>Knot</h3>
+          <p>Your familiar assistant, at home in every app. Coming soon.</p>
+          <span class="app-open">Meet Knot <i aria-hidden="true">→</i></span>
+        </li>
+      </ul>
+    </div>
+    <div class="wrap"><div class="carousel-bar" aria-hidden="true"><span id="cBar"></span></div></div>
+  </section>
+
+  <!-- APPS / FEATURES -->
+  <section class="features" aria-labelledby="featuresHeading">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow reveal">Good on their own. Great in your corner.</p>
+        <h2 id="featuresHeading" class="reveal">A place for every<br>part of your process.</h2>
+        <p class="sec-lede reveal">Focused tools for what you do. A shared world for who you do it with.</p>
+      </header>
+
+      <article class="feature reveal">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="app-dot" style="--c:#e0a273"></span>Jasper Draft</p>
+          <h3>A little space.<br><em>For your big ideas.</em></h3>
+          <p>Give your thinking room to grow. Write, organise, and bring the right people into the same document — with every comment and change in one place.</p>
+          <ul class="bullets">
+            <li>Invitations you approve, before anyone reads a line</li>
+            <li>Clean typography that gets out of the way</li>
+            <li>Turning a page into a brief, in one step</li>
+          </ul>
+          <a class="link-arrow" href="#join">Open Draft
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="feature-art">
+          <div class="mock mock-paper">
+            <p class="mock-kicker">A little thought, with potential</p>
+            <h4 class="mock-serif">What if we made something wonderful?</h4>
+            <div class="mock-lines" aria-hidden="true"><i style="width:92%"></i><i style="width:84%"></i><i style="width:61%"></i></div>
+            <div class="mock-rule"></div>
+            <p class="mock-hand" aria-hidden="true">keep this one</p>
+            <div class="mock-comment">
+              <span class="avatar sm">AK</span>
+              <div><b>Alex</b><p>This is the line. Keep it.</p></div>
+            </div>
+            <span class="mock-caret" aria-hidden="true"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature feature--flip reveal">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="app-dot" style="--c:#8db9b4"></span>Jasper Meet</p>
+          <h3>Great things start<br><em>with a conversation.</em></h3>
+          <p>Make room for the conversation. Meet face to face, share your screen, and end with the decision, the owner and the next step already written down.</p>
+          <ul class="bullets">
+            <li>Notes and transcript, ready when the call ends</li>
+            <li>Agenda pulled from the doc you were just editing</li>
+            <li>Calendar that respects the space between meetings</li>
+          </ul>
+          <a class="link-arrow" href="#join">Open Meet
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="feature-art">
+          <div class="mock mock-call">
+            <div class="call-grid">
+              <div class="call-tile" style="--g1:#4a3a33;--g2:#1d1a1a"><span class="avatar lg">DM</span><span class="call-name">Dylan</span><span class="call-mic" aria-hidden="true"></span></div>
+              <div class="call-tile" style="--g1:#33403d;--g2:#171b1b"><span class="avatar lg alt">AK</span><span class="call-name">Alex</span></div>
+              <div class="call-tile" style="--g1:#3a3446;--g2:#191821"><span class="avatar lg alt2">JR</span><span class="call-name">Jamie</span></div>
+            </div>
+            <div class="call-bar">
+              <span class="call-live"><i></i>Recording notes</span>
+              <span class="call-btns" aria-hidden="true"><i></i><i></i><i class="end"></i></span>
+            </div>
+            <div class="call-caption">“Let’s ship the warm version first.”<span>Alex · 00:14:22</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature reveal">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="app-dot" style="--c:#f5a05e"></span>Jasper Studio</p>
+          <h3>Your next idea.<br><em>Made for more.</em></h3>
+          <p>Your creative work, with company. Shape a plan, bring your creator team together, and explore directions you would not have reached alone.</p>
+          <ul class="bullets">
+            <li>Creative briefs that carry their references</li>
+            <li>Boards for mood, colour and type</li>
+            <li>Autopilot for the first pass, never the final say</li>
+          </ul>
+          <a class="link-arrow" href="#join">Open Studio
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="feature-art">
+          <div class="mock mock-studio">
+            <div class="studio-art" aria-hidden="true">
+              <span class="studio-sun"></span>
+              <span class="studio-hill"></span>
+              <span class="studio-grain"></span>
+            </div>
+            <div class="studio-foot">
+              <div>
+                <p class="mock-kicker">The creative brief</p>
+                <h4 class="mock-serif">Make some waves.</h4>
+              </div>
+              <div class="swatches" aria-hidden="true"><i style="--s:#f99a5f"></i><i style="--s:#e9d9c4"></i><i style="--s:#2a2b30"></i><i style="--s:#8db9b4"></i></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature feature--flip reveal">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="app-dot" style="--c:#bfae94"></span>Jasper Reach</p>
+          <h3>The right people.<br><em>The next possibility.</em></h3>
+          <p>Turn a promising introduction into a real conversation. Bring prospects into meetings and share reviewed updates with your team.</p>
+          <ul class="bullets">
+            <li>Introductions with context, not just names</li>
+            <li>Every conversation keeps its own history</li>
+            <li>Updates your team can read, and you approved</li>
+          </ul>
+          <a class="link-arrow" href="#join">Open Reach
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="feature-art">
+          <div class="mock mock-reach">
+            <div class="prospect">
+              <span class="avatar xl">AM</span>
+              <div><b>Alex Morgan</b><i>Illustrative prospect · Design lead</i></div>
+              <span class="prospect-tag">Warm</span>
+            </div>
+            <ol class="pipeline">
+              <li class="done"><span>01</span>Introduction</li>
+              <li class="done"><span>02</span>Conversation</li>
+              <li><span>03</span>Studio review</li>
+              <li><span>04</span>Next step</li>
+            </ol>
+            <p class="mock-foot">Shared with your team · You approved this update</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature" id="teams">
+        <div class="feature-copy reveal">
+          <p class="eyebrow"><span class="app-dot" style="--c:#94a8c4"></span>Jasper Teams</p>
+          <h3>Your people.<br><em>Your shared momentum.</em></h3>
+          <p>Bring the notes, creative teams, meetings and prospect updates you choose into the team conversation. Connection does not mean everything, everywhere.</p>
+          <ul class="bullets">
+            <li>Pick the sources, one by one</li>
+            <li>Permissions follow the original work</li>
+            <li>A feed that reads like a story, not a log</li>
+          </ul>
+          <a class="link-arrow" href="#join">Open Teams
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="feature-art reveal">
+          <div class="mock mock-teams">
+            <div class="team-head">
+              <span class="avatar sm">DM</span>
+              <div><b>The Tuesday Room</b><i>6 people · 3 sources</i></div>
+              <span class="team-live">Live</span>
+            </div>
+            <div class="team-item">
+              <span class="chip chip--doc">Draft</span>
+              <b>The launch note</b>
+              <p>“Warm version first, then the wide one.”</p>
+            </div>
+            <div class="team-item">
+              <span class="chip chip--call">Meet</span>
+              <b>Studio review · 2:30</b>
+              <p>Notes and three decisions attached.</p>
+            </div>
+            <div class="team-item team-item--quiet">
+              <span class="chip chip--who">Reach</span>
+              <b>Alex Morgan</b>
+              <p>Update shared · reviewed by you</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONNECTED -->
+  <section class="connected" id="connected" aria-labelledby="connectedHeading">
+    <div class="wrap">
+      <header class="sec-head sec-head--wide">
+        <div>
+          <p class="eyebrow reveal">The bigger picture</p>
+          <h2 id="connectedHeading" class="reveal">Less starting over.<br>More moving forward.</h2>
+        </div>
+        <p class="sec-lede reveal">An idea does not live in just one app. Neither should your momentum. Here is how the pieces come together — only as far as you let them.</p>
+      </header>
+
+      <ol class="flow">
+        <li class="flow-step reveal">
+          <span class="flow-num">01</span>
+          <h3>Write</h3>
+          <p>A passing thought becomes a page in Draft. One line is enough to start.</p>
+          <span class="flow-tag">Draft</span>
+        </li>
+        <li class="flow-step reveal">
+          <span class="flow-num">02</span>
+          <h3>Meet</h3>
+          <p>Invite two people. The agenda is the page you were just writing.</p>
+          <span class="flow-tag">Meet</span>
+        </li>
+        <li class="flow-step reveal">
+          <span class="flow-num">03</span>
+          <h3>Create</h3>
+          <p>The decisions arrive in Studio as a brief, references attached.</p>
+          <span class="flow-tag">Studio</span>
+        </li>
+        <li class="flow-step reveal">
+          <span class="flow-num">04</span>
+          <h3>Together</h3>
+          <p>Your team sees the thread: page, meeting, brief. Nothing else.</p>
+          <span class="flow-tag">Teams</span>
+        </li>
+      </ol>
+
+      <div class="flow-note reveal">
+        <span class="pulse" aria-hidden="true"></span>
+        <p><b>Illustrative workflow.</b> Every hop is a permission you grant, and can take back.</p>
+        <a class="link-arrow" href="#questions">How connections work
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- IDENTITY -->
+  <section class="identity" aria-labelledby="identityHeading">
+    <div class="wrap identity-grid">
+      <div class="identity-copy">
+        <p class="eyebrow reveal">One account</p>
+        <h2 id="identityHeading" class="reveal">One account.<br><em>All your possibilities.</em></h2>
+        <p class="sec-lede reveal">Your name, your photo, your preferences — once. Walk into any Jasper app and it already knows how you like to work. Walk out and nothing follows you that you did not bring.</p>
+        <ul class="checks reveal">
+          <li><span class="check" aria-hidden="true"></span><b>One sign-in.</b> Seven apps, no second password to remember.</li>
+          <li><span class="check" aria-hidden="true"></span><b>One profile.</b> Your name and photo, everywhere you work.</li>
+          <li><span class="check" aria-hidden="true"></span><b>One switch.</b> Disconnect an app and the sharing stops that second.</li>
+        </ul>
+      </div>
+      <div class="identity-art reveal">
+        <div class="signin">
+          <p class="signin-brand">jasper<span>.</span></p>
+          <h3>Continue to your workspace</h3>
+          <div class="signin-people" aria-hidden="true"><span class="avatar">DM</span><span class="avatar alt">AK</span><span class="avatar alt2">JR</span><i>+4</i></div>
+          <div class="signin-field"><span>dylan@jasper.app</span><i aria-hidden="true"></i></div>
+          <button class="btn btn-cream btn-block" type="button">Continue</button>
+          <p class="signin-foot">One sign-in · All seven apps</p>
+        </div>
+        <div class="signin-badge" aria-hidden="true">Approved by you</div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="principles">
+        <div class="principle reveal">
+          <span class="p-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3.2v5.4c0 4.3-2.9 7.9-7 9.4-4.1-1.5-7-5.1-7-9.4V6.2L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 12.2l2.1 2.1 4-4.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Your work stays yours</h3>
+          <p>Private by default. Nothing is published, indexed or trained on without a clear yes from you.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="p-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.6" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="6" r="2.6" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="2.6" stroke="currentColor" stroke-width="1.5"/><path d="M8.4 10.9 15.6 7M8.4 13.1l7.2 3.9" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <h3>Connections you approve</h3>
+          <p>Each bridge between apps is a choice you make, one source at a time — and can undo just as easily.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="p-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 12s3.2-6 8-6 8 6 8 6-3.2 6-8 6-8-6-8-6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <h3>Nothing leaves without you</h3>
+          <p>Every shared update is one you reviewed first. Your assistant prepares; it never presses send.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="questions" aria-labelledby="faqHeading">
+    <div class="wrap faq-grid">
+      <header>
+        <p class="eyebrow reveal">Straight answers</p>
+        <h2 id="faqHeading" class="reveal">Good questions.<br>Clear answers.</h2>
+        <p class="sec-lede reveal">If something is missing, ask Knot — it will tell you what it knows, and what it does not.</p>
+      </header>
+      <div class="faq-list">
+        <details class="reveal" open>
+          <summary><span>Do I need a separate account for each app?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-a"><p>No. One Jasper account signs you in everywhere. Your profile, preferences and appearance travel with you, and you can leave any app without disturbing the rest.</p></div>
+        </details>
+        <details class="reveal">
+          <summary><span>What actually gets shared between apps?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-a"><p>Only what you connect. Linking a page to a meeting shares that page and its comments with the people in that meeting — not your other documents, and not your drafts.</p></div>
+        </details>
+        <details class="reveal">
+          <summary><span>Can I undo a connection later?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-a"><p>Yes, at any time, from the source itself. Removing a connection stops future sharing immediately; what was already read stays read, as it would with any document you handed someone.</p></div>
+        </details>
+        <details class="reveal">
+          <summary><span>Is my work used to train models?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-a"><p>Not by default. Your content stays out of model training unless you explicitly opt in, per workspace, and you can withdraw that choice.</p></div>
+        </details>
+        <details class="reveal">
+          <summary><span>What is Knot, and when can I use it?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-a"><p>Knot is the assistant that sits across the family: it can prepare a brief, summarise a meeting, or draft the awkward message. It is in preview now and arriving in every app soon.</p></div>
+        </details>
+        <details class="reveal">
+          <summary><span>Does Teams see everything my team does?</span><i aria-hidden="true"></i></summary>
+          <div class="faq-a"><p>No. A team sees the items you add to it, and permissions still follow the original work. Someone without access to a document cannot read it through Teams.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDES -->
+  <section class="guides" aria-labelledby="guidesHeading">
+    <div class="wrap">
+      <div class="guides-head">
+        <h2 id="guidesHeading" class="reveal">The connections, explained.</h2>
+        <a class="link-arrow reveal" href="#questions">All guides
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="guide-grid">
+        <a class="guide reveal" href="#questions">
+          <span class="guide-kicker">Five minutes</span>
+          <h3>From a note to a meeting invite</h3>
+          <p>How an agenda travels from Draft to Meet, and who can see it on the way.</p>
+          <span class="guide-go" aria-hidden="true">Read →</span>
+        </a>
+        <a class="guide reveal" href="#questions">
+          <span class="guide-kicker">Permissions</span>
+          <h3>What Teams can and cannot see</h3>
+          <p>A short, honest map of sources, approvals and the edges of sharing.</p>
+          <span class="guide-go" aria-hidden="true">Read →</span>
+        </a>
+        <a class="guide reveal" href="#questions">
+          <span class="guide-kicker">Knot</span>
+          <h3>Working with a familiar assistant</h3>
+          <p>What Knot prepares, what it asks first, and what it will never do for you.</p>
+          <span class="guide-go" aria-hidden="true">Read →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="join" aria-labelledby="ctaHeading">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="wrap cta-inner">
+      <p class="eyebrow reveal">Coming soon</p>
+      <h2 id="ctaHeading" class="reveal">Make room for<br><em>what comes next.</em></h2>
+      <p class="cta-lede reveal">Seven apps, one account, and an assistant that has read the room. Join the list and we will open the doors a few people at a time.</p>
+      <form class="join-form reveal" id="joinForm" novalidate>
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required />
+        <button class="btn btn-cream" type="submit">Request an invite</button>
+      </form>
+      <p class="join-note reveal" id="joinNote" role="status">No more than one email a month. Unsubscribe in a click.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top" aria-label="Jasper Workspace, back to top">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 19V11a5 5 0 0 1 5-5h7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="6.4" cy="19.4" r="1.9" fill="currentColor"/></svg></span>
+        <span class="brand-word">jasper<span class="brand-dot">.</span></span>
+      </a>
+      <p>A family of focused apps for people who make things together.</p>
+    </div>
+    <nav class="foot-col" aria-label="Apps">
+      <h4>The apps</h4>
+      <a href="#apps">Draft</a><a href="#apps">Meet</a><a href="#apps">Studio</a><a href="#apps">Reach</a><a href="#apps">Teams</a><a href="#apps">Thread</a>
+    </nav>
+    <nav class="foot-col" aria-label="Company">
+      <h4>Workspace</h4>
+      <a href="#connected">How it connects</a><a href="#questions">FAQs</a><a href="#join">Request an invite</a><a href="#teams">For teams</a>
+    </nav>
+    <nav class="foot-col" aria-label="Elsewhere">
+      <h4>Elsewhere</h4>
+      <a href="#top">Journal</a><a href="#top">Status</a><a href="#top">Privacy</a><a href="#top">Terms</a>
+    </nav>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 Jasper Workspace. A demonstrative site.</p>
+    <p class="foot-fine">Knot is coming soon. Nothing here sends data anywhere.</p>
+    <a class="to-top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
